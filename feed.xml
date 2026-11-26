@@ -35,6 +35,23 @@
       <link>https://aigspod.github.io</link>
     </image>
 
+    <!-- Episode 31 -->
+    <item>
+      <title>Can you audit an AI weather model by turning its dials?</title>
+      <description>AI weather models now forecast about as well as the big physics-based systems, and forecasters are starting to rely on them. Can we check how one of them works? This episode follows a 2026 workshop paper that opens up GraphCast, DeepMind's weather model, with a sparse autoencoder and asks two questions: does a part of the model have to mean something physical to matter, and can parts associated with convection and spin be turned like dials to fix a known failure, hurricanes the model doesn't deepen enough? We meet patterns inside the model shaped like its own triangular mesh, one of which hurts two-day forecasts when switched off; dials that deepen storms, and a 51% headline that depends on choosing the setting after the fact (chosen fairly, the convection dial makes the typical error worse than leaving the model alone, and the vorticity dial roughly ties a simple bias correction); an answer key, ERA5, that itself misses these storms by tens of hectopascals (Hurricane Patricia: 872 on record, about 988 in ERA5); and what a real audit would need. An aigs pod extra, not tied to a journal-club meeting, and an unofficial summary, not produced by the authors. Narrated by a synthetic voice (Kokoro, "Bella"). Paper: Gu and Last, "Auditing Learned Dynamics in Weather Models" (2026), https://arxiv.org/abs/2611.25119</description>
+      <enclosure url="https://archive.org/download/audit-pod/Audit_pod.mp3"
+                 length="28235311"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">aigspod-ep031-audit</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:image href="https://aigspod.github.io/images/ep031.png"/>
+      <itunes:duration>19:36</itunes:duration>
+      <itunes:summary>Researchers reached inside GraphCast and found patterns shaped like its own mesh, and dials that deepen hurricanes. Scored fairly, the dials help less than the headline says, and the answer key itself is blurry. What would a real audit of an AI weather model need?</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>31</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
     <!-- Episode 30 -->
     <item>
       <title>Can a weather model learn without an answer key?</title>
