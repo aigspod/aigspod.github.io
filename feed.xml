@@ -35,6 +35,23 @@
       <link>https://aigspod.github.io</link>
     </image>
 
+    <!-- Episode 32 -->
+    <item>
+      <title>What should a model read next?</title>
+      <description>Data may be the biggest lever for building better AI models, and good text is running out. So what should a model read next? A sequel to our episode on epiplexity (episode 29, "Can computation create information?", https://archive.org/details/epiplexity-pod; video https://youtu.be/JCLiEXVWQ7g), the structure a learner with limited computing power can pull out of data, estimated as the area between a falling training curve and its floor. This episode follows a NeurIPS 2026 paper that turns that after-the-fact measure into stand-in signals used during training, twice: a librarian that picks which shelf of text a language model reads next, and a writer that composes text for a student model and is rewarded for lessons that stick. We meet a lazy baseline (read only the web pages) that matched the leading selector; half a point and what's inside it; a map of how shelves help each other that looks a lot like its own starting guess; why a model can't get better at predicting its own writing; two ways a writer can cheat a teacher, and the scrapbook that stops both; and what the student actually gained (mostly one grammar test, and every student gained). An aigs pod extra, not tied to a journal-club meeting, and an unofficial summary, not produced by the authors. Narrated by a synthetic voice (Kokoro, "Bella"). Paper: Su, Potapczynski, Qiu, Hughes and Wilson, "Epiplexity Guided Data Selection and Generation for Out-of-Distribution Generalization" (2026), https://arxiv.org/abs/2608.11746</description>
+      <enclosure url="https://archive.org/download/epiguide-pod/Epiguide_pod.mp3"
+                 length="25609820"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">aigspod-ep032-epiguide</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:image href="https://aigspod.github.io/images/ep032.png"/>
+      <itunes:duration>17:46</itunes:duration>
+      <itunes:summary>A sequel to our epiplexity episode: a librarian that picks what a language model reads by the structure it adds, and a writer rewarded for lessons that stick. A lazy baseline matches the clever selector, the gains are small, and the cleverest idea is a scrapbook.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>32</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
     <!-- Episode 31 -->
     <item>
       <title>Can you audit an AI weather model by turning its dials?</title>
