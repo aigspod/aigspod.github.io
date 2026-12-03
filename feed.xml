@@ -35,6 +35,23 @@
       <link>https://aigspod.github.io</link>
     </image>
 
+    <!-- Episode 33 -->
+    <item>
+      <title>If you warm the ocean, does the AI notice?</title>
+      <description>AI models can now play the part of the Earth's atmosphere, fast enough that scientists would love to use them as a laboratory: warm the ocean, and watch what the air does. But can a model be right about what comes next, and wrong about what causes it? This episode follows a December 2026 preprint on "causal collapse". It starts in a room with a heavy iron stove and a guesser who only has to predict the thermometer, then visits a tiny made-up planet where the right answer can be computed. There, AI models that forecast well feel about a third of the push they should from the ocean, and the better forecasters feel even less. We meet an ocean swapped out without the AI noticing; a window nobody can see; a helper who adds the right physics, and a guesser who learns to cancel it; a fix made of dice, which gets the first step right and the long run wrong; and a small re-run of our own. An aigs pod extra, not tied to a journal-club meeting, and an unofficial summary, not produced by the authors. Narrated by a synthetic voice (Kokoro, "Bella"). Paper: Barnes, Howard and McKinnon, "Causal collapse in autoregressive AI emulators of the coupled Earth system" (2026), https://arxiv.org/abs/2612.03601</description>
+      <enclosure url="https://archive.org/download/collapse-pod/Collapse_pod.mp3"
+                 length="26095788"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">aigspod-ep033-collapse</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:image href="https://aigspod.github.io/images/ep033.png"/>
+      <itunes:duration>18:07</itunes:duration>
+      <itunes:summary>AI models of the atmosphere can forecast well and still barely respond to the ocean they are given. A stove, a hidden window and a roll of the dice explain why, what fixes it, and what the fix breaks.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>33</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
     <!-- Episode 32 -->
     <item>
       <title>What should a model read next?</title>
