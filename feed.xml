@@ -35,6 +35,23 @@
       <link>https://aigspod.github.io</link>
     </image>
 
+    <!-- Episode 34 -->
+    <item>
+      <title>What if CO2 had stayed at 1940?</title>
+      <description>We only get one Earth, and it only ran once: carbon dioxide rose, and the oceans warmed, largely because of it. AI models of the atmosphere learn from that one history, so a what-if that pulls the two apart (carbon dioxide held at its 1940 level while the oceans warm as they did) can go badly wrong: one such model turned much of the land colder. This episode follows a September 2026 preprint that proposes a cheap fix, ReRoute: hide carbon dioxide from the network, add its known first effect, the extra heating of each layer of air, on top of the prediction, and retrain on the same records. It starts with a house, an attic that kept getting more insulation and a smart thermometer that predicts the next hour, then follows three tests: a puff of dye with an exact answer, a physics model as an answer key (better on the extreme exams, slightly worse on the mild one), and the real record, where the fix removes a too-big cooling and nobody can yet grade what's left. Then the fine print: a machine-checked proof, and the leak if the handed-in heat is off. An aigs pod extra, not tied to a journal-club meeting, and an unofficial summary, not produced by the authors. Narrated by a synthetic voice (Kokoro, "Bella"). Paper: Yao, Gandhi, Duruisseaux, Bonev, Locatello and Anandkumar, "Counterfactual Predictions in Scientific Emulators Without Controlled Experiments" (2026), https://arxiv.org/abs/2610.02252</description>
+      <enclosure url="https://archive.org/download/reroute-pod/Reroute_pod.mp3"
+                 length="23238872"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">aigspod-ep034-reroute</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:image href="https://aigspod.github.io/images/ep034.png"/>
+      <itunes:duration>16:08</itunes:duration>
+      <itunes:summary>An AI model of the atmosphere, asked what if carbon dioxide had stayed at 1940, turned the land colder. A house, a taped-over dial and some handed-in heat explain a cheap fix, where it helps, and what nobody can grade yet.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>34</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
     <!-- Episode 33 -->
     <item>
       <title>If you warm the ocean, does the AI notice?</title>
