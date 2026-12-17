@@ -35,6 +35,23 @@
       <link>https://aigspod.github.io</link>
     </image>
 
+    <!-- Episode 35 -->
+    <item>
+      <title>Can poking an AI forecaster map the planet?</title>
+      <description>Could a dry year in the Amazon change the temperature on the Tibetan Plateau, half a world away? You can't dry out a rainforest to find out, and records only show far-apart places rising and falling together. So a team trained an AI to forecast next month across the world's land, then edited one region's past, a little, and watched what moved far away. This episode runs their experiment with you first: two copies of the past, one slightly greener Amazon, and a possible relay through Central Africa. Then it opens up the machine, pictured as a briefing room of forty-six delegates passing one notebook down a row, and lines up three ways such a map could fool us: the ocean that isn't in the room, the reading order that could shape the arrows, and the missing yardstick. The verdict: a list of leads, not a map of the wiring. An aigs pod extra, not tied to a journal-club meeting, and an unofficial summary, not produced by the authors. Narrated by a synthetic voice (VoxCPM2 cloning Kokoro's "Bella"). Paper: Zhang, Huang, Frazzetto, Camps-Valls, Tang and Kurths, "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models" (2026), https://arxiv.org/abs/2612.24319</description>
+      <enclosure url="https://archive.org/download/climflow-pod/Climflow_pod.mp3"
+                 length="20027696"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">aigspod-ep035-climflow</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:image href="https://aigspod.github.io/images/ep035.png"/>
+      <itunes:duration>13:54</itunes:duration>
+      <itunes:summary>An AI forecaster, nudged in the Amazon, points to Tibet. Does that show how the planet is wired, or how the forecaster thinks? A briefing room with no ocean in it, and three suspects.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>35</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
     <!-- Episode 34 -->
     <item>
       <title>What if CO2 had stayed at 1940?</title>
