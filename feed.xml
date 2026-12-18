@@ -35,6 +35,23 @@
       <link>https://aigspod.github.io</link>
     </image>
 
+    <!-- Episode 37 -->
+    <item>
+      <title>What does half a weather forecast look like?</title>
+      <description>AI now makes some of the best weather forecasts in the world, in steps nobody can read. The authors of a new paper found a way to stop the machine partway through its work and turn its half-finished numbers into a weather map. Picture a corridor of sixteen painters in closed rooms, passing one canvas along. We walk down it room by room, and watch the picture arrive: the broad shapes first, the fine detail later. Then we send all sixteen painters home, and the machine still makes a forecast. How? Along the way: a translator for a private shorthand, the tides in the air, two more machines built very differently that work in much the same order, and an old forecaster's test, whether the wind and the pressure fit together. An aigs pod extra, not tied to a journal-club meeting, and an unofficial summary, not produced by the authors. Narrated by a synthetic voice (VoxCPM2 cloning Kokoro's "Bella"). Paper: Beylich, Tempest, Selz and Craig, "Interpretability of AI weather models via intermediate decoding" (2026), https://arxiv.org/abs/2610.24110</description>
+      <enclosure url="https://archive.org/download/decoding-pod/Decoding_pod.mp3"
+                 length="26204312"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">aigspod-ep037-decoding</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:image href="https://aigspod.github.io/images/ep037.png"/>
+      <itunes:duration>18:12</itunes:duration>
+      <itunes:summary>Scientists stopped an AI weather forecaster partway through its work and pulled out the map it had so far. Sixteen painters, one canvas, and a forecast that survives when you send the painters home.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>37</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
     <!-- Episode 36 -->
     <item>
       <title>If you push El Niño inside an AI, does the weather follow?</title>
