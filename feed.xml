@@ -35,6 +35,23 @@
       <link>https://aigspod.github.io</link>
     </image>
 
+    <!-- Episode 36 -->
+    <item>
+      <title>If you push El Niño inside an AI, does the weather follow?</title>
+      <description>This December the tropical Pacific is running almost three degrees Celsius warmer than normal. That El Niño took months to build. This episode is about another one, made inside an AI weather forecaster, in a five-day forecast, by scientists who reached in and pushed. The ocean warmed, and moisture, winds and air pressure across the tropics shifted in a pattern a lot like the real thing. So does the machine know how weather works? Picture an orchestra of a hundred and thirty-three million players, seated like a map of the world, and slips of paper telling each one to play a little louder or softer. Then the same approach is tried on the AI's too-gentle hurricanes, and fails, and the failure raises the question that matters: who, exactly, got the slips? Along the way: random pushes that do almost nothing, a trained fix that gets the wind number closer and the storm's shape wrong, and a simple correction that is hard to beat. An aigs pod extra, not tied to a journal-club meeting, and an unofficial summary, not produced by the authors. Narrated by a synthetic voice (VoxCPM2 cloning Kokoro's "Bella"). Paper: Bommer, Kretschmer, Hedström, Kasteleyn, Lucic, Spuler, Lehmann and Höhne, "Can we intervene in a Deep Learning Weather Prediction Model? Opportunities and Perspectives" (2026), https://arxiv.org/abs/2612.16160</description>
+      <enclosure url="https://archive.org/download/mistic-pod/Mistic_pod.mp3"
+                 length="26101167"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">aigspod-ep036-mistic</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:image href="https://aigspod.github.io/images/ep036.png"/>
+      <itunes:duration>18:07</itunes:duration>
+      <itunes:summary>Scientists reached inside an AI weather model and pushed its Pacific into an El Niño, and the weather around it changed too. An orchestra seated like a map, some slips of paper, and a question about who got them.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>36</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
     <!-- Episode 35 -->
     <item>
       <title>Can poking an AI forecaster map the planet?</title>
