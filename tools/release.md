@@ -13,3 +13,6 @@ Push a commit to a branch named for when it should go live (UTC), and GitHub put
 - A branch that conflicts with `main` or breaks `feed.xml` is left alone and the run fails; fix the branch and push again.
 - The repo is public, so a waiting branch can be read by anyone who looks.
 - GitHub turns scheduled workflows off after 60 days without activity in the repo. The Actions tab has a button to turn it back on.
+
+To queue an episode behind one that isn't out yet, start its branch from the earlier episode's branch. When its time comes, the commits already on main
+are dropped (`--empty=drop`, git 2.45 or newer) and only the new episode is added.

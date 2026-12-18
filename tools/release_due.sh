@@ -14,7 +14,7 @@ while read -r ref; do
   fi
   if [[ ${BASH_REMATCH[1]} > $now ]]; then echo "not due: $b"; continue; fi
   start=$(git rev-parse HEAD)
-  if git cherry-pick "$start..$ref" \
+  if git cherry-pick --empty=drop "$start..$ref" \
      && python3 -c "import xml.dom.minidom as x; x.parse('feed.xml')" \
      && git push origin HEAD:main; then
     echo "published: $b"; echo 'published=true' >> "$out"
