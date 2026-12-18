@@ -1,0 +1,26 @@
+# Publishes release/<UTC time>-<name> branches once their time has passed. How to use it: tools/release.md
+name: release
+on:
+  schedule:
+    - cron: '7,37 * * * *'   # GitHub often starts these late
+  workflow_dispatch:
+permissions:
+  contents: write   # push to main, delete the published branch
+  pages: write      # ask for a site build (a push made by a workflow doesn't start one)
+concurrency:
+  group: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - id: publish
+        run: bash tools/release_due.sh
+      - if: ${{ !cancelled() && steps.publish.outputs.published == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
