@@ -35,6 +35,22 @@
       <link>https://aigspod.github.io</link>
     </image>
 
+    <!-- Episode 38 -->
+    <item>
+      <title>Can you get a day back from its average?</title>
+      <description>A weather keeper empties the rain gauge every morning and writes down one number. Eleven millimeters. But was it drizzle all day, or one wild hour? Climate simulations do the same on a huge scale: they often keep one average per day, and the hours are gone. A team in Paris built an AI that writes hours back. It doesn't give one answer, it gives many, and every one agrees with the number that was kept. Along the way: why the safest guess can be a day that never happened, rain that falls upwards, whether to write a day in one go or split it in half, and what "exact" does and doesn't promise. An aigs pod extra, not tied to a journal-club meeting, and an unofficial summary, not produced by the authors. Narrated by a synthetic voice (VoxCPM2 cloning Kokoro's "Bella"). Paper: Delefosse, Tavernier, Keisler, Charantonis and Béréziat, "MUNDO: a multiresolution generative framework for temporal downscaling" (2026), https://arxiv.org/abs/2611.30868</description>
+      <enclosure url="https://archive.org/download/mundo-pod/Mundo_pod.mp3"
+                 length="25373230"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">aigspod-ep038-mundo</guid>
+      <pubDate>Mon, 21 Dec 2026 13:30:00 +0000</pubDate>
+      <itunes:image href="https://aigspod.github.io/images/ep038.png"/>
+      <itunes:duration>17:37</itunes:duration>
+      <itunes:summary>One number in a notebook, and twenty-four missing hours. An AI that writes many possible days, all true to the number, and what that does and doesn't tell you.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>38</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <!-- Episode 37 -->
     <item>
       <title>What does half a weather forecast look like?</title>
