@@ -2,9 +2,15 @@
 name: release
 on:
   schedule:
-    - cron: '7,37 * * * *'   # GitHub often starts these late
+    - cron: '7,37 * * * *'   # GitHub starts only a few of these a day, so a run waits for a release that is due soon
+  push:
+    branches: ['release/**']
   workflow_dispatch:
+    inputs:
+      skip:
+        description: Leave empty (a run fills this in when it hands over to the next)
 permissions:
+  actions: write    # start the next run when a wait outlasts this one
   contents: write   # push to main, delete the published branch
   pages: write      # ask for a site build (a push made by a workflow doesn't start one)
 concurrency:
@@ -12,15 +18,24 @@ concurrency:
 jobs:
   release:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 0
+      - env:
+          SKIP: ${{ inputs.skip }}
+        run: bash tools/release_wait.sh
       - id: publish
+        timeout-minutes: 10
         run: bash tools/release_due.sh
       - if: ${{ !cancelled() && steps.publish.outputs.published == 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - if: ${{ !cancelled() && steps.publish.outputs.tried == 'true' }}   # also when a branch failed: the others still go out on time
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SKIP: ${{ steps.publish.outputs.bad }}
+        run: bash tools/release_wait.sh handover
