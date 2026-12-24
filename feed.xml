@@ -35,6 +35,22 @@
       <link>https://aigspod.github.io</link>
     </image>
 
+    <!-- Episode 39 -->
+    <item>
+      <title>What can you learn from a light switch with no label?</title>
+      <description>It's your first evening in an old house, and there's a wall of switches with no labels. You flip one and the kitchen goes dark. So that's the kitchen light. Or is it? People who study AI are standing in that hallway: they can see every part of the machine, switch parts off, and watch what breaks, and still not know how it works. Brain scientists have been there for a long time, and have been fooled in instructive ways. This episode follows a short November 2026 paper that turns their lessons into five questions. Along the way: a songbird whose song fell apart when one spot in its brain was switched off, and came back within days in birds that had lost that spot for good; a note inside an AI that anyone could read and the AI hardly used; twenty parts that held more than half the trees; and a part that quit its job while the work went on. Then the fine print: it's an argument, with no new experiments. An aigs pod extra, not tied to a journal-club meeting, and an unofficial summary, not produced by the authors. Narrated by a synthetic voice (Kokoro, a blend that is mostly "Bella"). Paper: Hu, Jiang, Xie, Ratan Murty and Varma, "Mechanistic Interpretability Needs a Logic of Inference" (2026), https://arxiv.org/abs/2611.14483</description>
+      <enclosure url="https://archive.org/download/inference-pod/Inference_pod.mp3"
+                 length="28714642"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">aigspod-ep039-inference</guid>
+      <pubDate>Tue, 29 Dec 2026 13:30:00 +0000</pubDate>
+      <itunes:image href="https://aigspod.github.io/images/ep039.png"/>
+      <itunes:duration>19:56</itunes:duration>
+      <itunes:summary>You flip a switch and the kitchen goes dark. What have you learned? An evening in a house with no labels, a bird that sang again, and five questions to ask when someone says they found the part of an AI that does something.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>39</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <!-- Episode 38 -->
     <item>
       <title>Can you get a day back from its average?</title>
