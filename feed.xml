@@ -35,6 +35,22 @@
       <link>https://aigspod.github.io</link>
     </image>
 
+    <!-- Episode 41 -->
+    <item>
+      <title>Do six weather AIs see the same sky?</title>
+      <description>Two old logbooks, from two ships, in two codes that nobody can read. Did the captains see the same sky? The captains are AIs, the ones that now forecast the weather, and we can't read their books either. This episode follows a December 2026 preprint from LMU Munich that compares six of them without reading a word: you don't ask what a page says, you ask which pages look alike. And there's a trap in it: two AIs that had learned nothing at all scored 98 out of 100 for being alike. Along the way: a globe that gets turned until London sits where Winnipeg was; two music boxes that show how much of an agreement is only the beat; a belt of the world where some of the AIs drift apart in July; and an AI that puts its sixth draft aside and hands it back at the end. Then the fine print: six AIs, three of them siblings, and one year of weather. The study can't say whether they learned the same thing from the sky, or from the same record of it, and it doesn't show that AIs that look alike inside make the same mistakes. An aigs pod extra, not tied to a journal-club meeting, and an unofficial summary, not produced by the authors. Narrated by a synthetic voice (Kokoro, a blend that is mostly "Bella"). Paper: Tempest, Beylich, Peralt and Craig, "Representational Similarity Across AI Weather Models" (2026), https://arxiv.org/abs/2612.30599</description>
+      <enclosure url="https://archive.org/download/sky-pod/Sky_pod.mp3"
+                 length="29192381"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">aigspod-ep041-sky</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 +0000</pubDate>
+      <itunes:image href="https://aigspod.github.io/images/ep041.png"/>
+      <itunes:duration>20:16</itunes:duration>
+      <itunes:summary>Two logbooks in two codes that nobody can read. Did the captains see the same sky? How to compare what weather AIs have learned without reading it, a trap that catches two that learned nothing, and a question about second opinions.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>41</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <!-- Episode 40 -->
     <item>
       <title>Can a list of numbers carry a love of owls?</title>
