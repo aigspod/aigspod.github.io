@@ -35,6 +35,38 @@
       <link>https://aigspod.github.io</link>
     </image>
 
+    <!-- Episode 40 -->
+    <item>
+      <title>Can a list of numbers carry a love of owls?</title>
+      <description>A parcel arrives with ten thousand slips of paper in it, and nothing on them but numbers. Whoever wrote them had been told to love owls. Is that in the parcel? This episode follows a paper published in Nature in April 2026. An AI told to love owls wrote nothing but numbers, a fresh copy of it trained on those numbers, and afterwards the copy named the owl as its favorite animal more than 60 times in a hundred, up from about 12. We open the parcel four times: is there anything in it, where is it, who can read it, and what did they get? Along the way: a tune played with its notes shuffled; a small network that learned to read handwriting from static; an AI that named the cat as both its favorite and its least favorite animal; and what came through when the numbers were written by an AI with bad habits. Then the fine print: the effect is patchy in some models, nobody can say exactly how it works, and the follow-up studies don't all agree. Three of the paper's authors work at Anthropic, which makes Claude, and Claude helped to write this episode. An aigs pod extra, not tied to a journal-club meeting, and an unofficial summary, not produced by the authors. Narrated by a synthetic voice (Kokoro, a blend that is mostly "Bella"). Paper: Cloud, Le, Chua, Betley, Sztyber-Betley, Mindermann, Hilton, Marks and Evans, "Language models transmit behavioural traits through hidden signals in data" (Nature, 2026), https://doi.org/10.1038/s41586-026-10319-8</description>
+      <enclosure url="https://archive.org/download/owl-pod/Owl_pod.mp3"
+                 length="27949671"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">aigspod-ep040-owl</guid>
+      <pubDate>Thu, 31 Dec 2026 13:30:00 +0000</pubDate>
+      <itunes:image href="https://aigspod.github.io/images/ep040.png"/>
+      <itunes:duration>19:24</itunes:duration>
+      <itunes:summary>Ten thousand slips of paper, nothing on them but numbers, written by an AI that was told to love owls. Can the owl be in there? A parcel opened four times, and a question about what we pass on without knowing it.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>40</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <!-- Episode 39 -->
+    <item>
+      <title>What can you learn from a light switch with no label?</title>
+      <description>It's your first evening in an old house, and there's a wall of switches with no labels. You flip one and the kitchen goes dark. So that's the kitchen light. Or is it? People who study AI are standing in that hallway: they can see every part of the machine, switch parts off, and watch what breaks, and still not know how it works. Brain scientists have been there for a long time, and have been fooled in instructive ways. This episode follows a short November 2026 paper that turns their lessons into five questions. Along the way: a songbird whose song fell apart when one spot in its brain was switched off, and came back within days in birds that had lost that spot for good; a note inside an AI that anyone could read and the AI hardly used; twenty parts that held more than half the trees; and a part that quit its job while the work went on. Then the fine print: it's an argument, with no new experiments. An aigs pod extra, not tied to a journal-club meeting, and an unofficial summary, not produced by the authors. Narrated by a synthetic voice (Kokoro, a blend that is mostly "Bella"). Paper: Hu, Jiang, Xie, Ratan Murty and Varma, "Mechanistic Interpretability Needs a Logic of Inference" (2026), https://arxiv.org/abs/2611.14483</description>
+      <enclosure url="https://archive.org/download/inference-pod/Inference_pod.mp3"
+                 length="28714642"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">aigspod-ep039-inference</guid>
+      <pubDate>Tue, 29 Dec 2026 13:30:00 +0000</pubDate>
+      <itunes:image href="https://aigspod.github.io/images/ep039.png"/>
+      <itunes:duration>19:56</itunes:duration>
+      <itunes:summary>You flip a switch and the kitchen goes dark. What have you learned? An evening in a house with no labels, a bird that sang again, and five questions to ask when someone says they found the part of an AI that does something.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>39</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <!-- Episode 38 -->
     <item>
       <title>Can you get a day back from its average?</title>
